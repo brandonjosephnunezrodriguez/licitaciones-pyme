@@ -1,0 +1,71 @@
+{
+  "codigo": "DEMO-001",
+  "hallazgos": [
+    {
+      "tipo": "cierre",
+      "respuesta": "Cierre: 10 de marzo de 2027, 15:00 (hora de Santiago).",
+      "critico": true,
+      "referencias": [
+        {
+          "archivo": "bases.pdf",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "tipo": "requisito",
+      "respuesta": "Adjuntar un plan de continuidad del servicio.",
+      "critico": true,
+      "referencias": [
+        {
+          "archivo": "bases.pdf",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "tipo": "item",
+      "respuesta": "Aseo de oficinas | jornada | 12",
+      "critico": false,
+      "referencias": [
+        {
+          "archivo": "bases.pdf",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "tipo": "item",
+      "respuesta": "Limpieza de vidrios | m² | 25,5",
+      "critico": false,
+      "referencias": [
+        {
+          "archivo": "bases.pdf",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "tipo": "precio",
+      "respuesta": "Ingresar precios unitarios netos en pesos chilenos (CLP).",
+      "critico": false,
+      "referencias": [
+        {
+          "archivo": "bases.pdf",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "tipo": "propuesta_tecnica",
+      "respuesta": "Describir la supervisión y el reemplazo por ausencias.",
+      "critico": false,
+      "referencias": [
+        {
+          "archivo": "bases.pdf",
+          "pagina": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "codigo": "DEMO-002",
+  "hallazgos": [
+    {
+      "tipo": "requisito",
+      "respuesta": "Adjuntar un plan de supervisión con frecuencia semanal.",
+      "critico": true,
+      "referencias": [
+        {
+          "archivo": "bases-escaneadas.pdf",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "respuesta": "Cierre: 12 de marzo de 2027 a las 15:00 (hora de Santiago).",
+      "critico": true,
+      "referencias": [
+        {
+          "archivo": "bases-escaneadas.pdf",
+          "pagina": 1
+        }
+      ]
+    }
+  ]
+}

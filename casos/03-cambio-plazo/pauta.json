@@ -1,0 +1,31 @@
+{
+  "codigo": "DEMO-003",
+  "hallazgos": [
+    {
+      "tipo": "cierre",
+      "respuesta": "Cierre vigente: 22 de marzo de 2027, 15:00 (hora de Santiago).",
+      "critico": true,
+      "referencias": [
+        {
+          "archivo": "modificacion-01.pdf",
+          "pagina": 1
+        },
+        {
+          "archivo": "bases.pdf",
+          "pagina": 1
+        }
+      ]
+    },
+    {
+      "tipo": "requisito",
+      "respuesta": "Adjuntar un programa de trabajo.",
+      "critico": true,
+      "referencias": [
+        {
+          "archivo": "bases.pdf",
+          "pagina": 1
+        }
+      ]
+    }
+  ]
+}
